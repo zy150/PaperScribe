@@ -1,0 +1,56 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# Python cache / build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+
+# Local PaperScribe configuration
+config.local.json
+config.*.local.json
+
+# Downloaded papers and generated reading artifacts
+pdfs/
+notes/
+assets/*/
+*.pdf
+*.tar
+*.tar.gz
+*.zip
+blocks.json
+*.blocks.json
+.cursor.json
+*.cursor.json
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo

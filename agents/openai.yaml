@@ -1,0 +1,3 @@
+display_name: PaperScribe
+short_description: 逐 block 精读论文，生成带翻译、图表、知识点总结和 Zotero 查询的 Obsidian 笔记。
+default_prompt: 读一下这篇论文，并按论文结构生成 Obsidian 精读笔记。

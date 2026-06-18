@@ -1,0 +1,30 @@
+{
+  "note_output_dir": "",
+  "pdf_download_dir": "",
+  "assets_dir": "",
+  "python": {
+    "conda_env_name": "",
+    "executable": ""
+  },
+  "zotero_db": "",
+  "zotero_storage": "",
+  "default_tags": [
+    "paper",
+    "deep-reading"
+  ],
+  "translation_block": {
+    "max_paragraphs": 3,
+    "continue_below_words": 270,
+    "stop_at_words": 450
+  },
+  "figure_policy": {
+    "center_html": true,
+    "insert_todo_on_failure": true
+  },
+  "network": {
+    "use_proxy": false,
+    "http_proxy": "http://127.0.0.1:7890",
+    "https_proxy": "http://127.0.0.1:7890",
+    "source_timeout_seconds": 60
+  }
+}
